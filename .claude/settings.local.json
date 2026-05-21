@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npx vite:*)",
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(cp:*)",
+      "Bash(mv stonebreaker:*)",
+      "Bash(rm:*)",
+      "Bash(mkdir:*)",
+      "Bash(npm run:*)",
+      "Bash(curl:*)",
+      "Bash(taskkill:*)",
+      "Bash(netstat:*)",
+      "WebSearch",
+      "Bash(pip show:*)",
+      "Bash(docker info:*)",
+      "Bash(docker compose:*)",
+      "Bash(docker ps:*)",
+      "Bash(ls:*)",
+      "Bash(wmic process:*)",
+      "Bash(tasklist:*)",
+      "Bash(do echo:*)",
+      "Bash(powershell:*)",
+      "Bash(do netstat:*)",
+      "Bash(PYTHONIOENCODING=utf-8 python:*)",
+      "Bash(cd:*)",
+      "Bash(xargs grep:*)",
+      "WebFetch(domain:docs.litellm.ai)"
+    ]
+  }
+}
